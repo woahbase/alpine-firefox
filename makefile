@@ -33,6 +33,7 @@ TESTCMD   := \
 # repo v3.21 has no build for armv6
 SKIP_armhf   := 1
 SKIP_loong64 := 1
+SKIP_riscv64 := 1
 SKIP_s390x   := 1
 # -- }}}
 

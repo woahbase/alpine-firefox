@@ -13,10 +13,10 @@
 [![dh_size:armv7l][209]][159]
 [![dh_size:i386][211]][161]
 [![dh_size:ppc64le][213]][163]
-[![dh_size:riscv64][214]][164]
 [![dh_size:x86_64][207]][157]
 <!--[![dh_size:armhf][210]][160]-->
 <!--[![dh_size:loong64][212]][162]-->
+<!--[![dh_size:riscv64][214]][164]-->
 <!--[![dh_size:s390x][215]][165]-->
 
 MultiArch Alpine Linux + S6 + GNU LibC + Firefox Browser.
